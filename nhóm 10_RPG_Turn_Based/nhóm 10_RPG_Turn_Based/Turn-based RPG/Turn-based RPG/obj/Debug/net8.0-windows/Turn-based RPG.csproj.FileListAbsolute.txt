@@ -1,0 +1,46 @@
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\bin\Debug\net8.0-windows\Turn-based RPG.exe
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\bin\Debug\net8.0-windows\Turn-based RPG.dll
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\bin\Debug\net8.0-windows\images\Doi.gif
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\bin\Debug\net8.0-windows\images\parallax-forest.png
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\bin\Debug\net8.0-windows\images\Rong.gif
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\bin\Debug\net8.0-windows\images\Rua.gif
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn_based_RPG.Form2.resources
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn_based_RPG.Properties.Resources.resources
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn-based RPG.csproj.GenerateResource.cache
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn-based RPG.GeneratedMSBuildEditorConfig.editorconfig
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn-based RPG.AssemblyInfoInputs.cache
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn-based RPG.AssemblyInfo.cs
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn-based RPG.csproj.CoreCompileInputs.cache
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn-based RPG.dll
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\refint\Turn-based RPG.dll
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn-based RPG.pdb
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\bin\Debug\net8.0-windows\Turn-based RPG.deps.json
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\bin\Debug\net8.0-windows\Turn-based RPG.runtimeconfig.json
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\bin\Debug\net8.0-windows\Turn-based RPG.pdb
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn-based RPG.genruntimeconfig.cache
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\ref\Turn-based RPG.dll
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn_based_RPG.Form3.resources
+D:\CODEGAME\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn_based_RPG.Form1.resources
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\bin\Debug\net8.0-windows\images\Doi.gif
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\bin\Debug\net8.0-windows\images\parallax-forest.png
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\bin\Debug\net8.0-windows\images\Rong.gif
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\bin\Debug\net8.0-windows\images\Rua.gif
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\bin\Debug\net8.0-windows\Turn-based RPG.exe
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\bin\Debug\net8.0-windows\Turn-based RPG.deps.json
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\bin\Debug\net8.0-windows\Turn-based RPG.runtimeconfig.json
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\bin\Debug\net8.0-windows\Turn-based RPG.dll
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\bin\Debug\net8.0-windows\Turn-based RPG.pdb
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn_based_RPG.Form1.resources
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn_based_RPG.Form2.resources
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn_based_RPG.Form3.resources
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn_based_RPG.Properties.Resources.resources
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn-based RPG.csproj.GenerateResource.cache
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn-based RPG.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn-based RPG.AssemblyInfoInputs.cache
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn-based RPG.AssemblyInfo.cs
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn-based RPG.csproj.CoreCompileInputs.cache
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn-based RPG.dll
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\refint\Turn-based RPG.dll
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn-based RPG.pdb
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\Turn-based RPG.genruntimeconfig.cache
+C:\Users\dangk\OneDrive\Tài liệu\Các môn học\OOP\Bài tập lớn\Turn-based RPG\Turn-based RPG\obj\Debug\net8.0-windows\ref\Turn-based RPG.dll
